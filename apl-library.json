@@ -1,20 +1,20 @@
 {
-  "name": "casparser",
-  "package": "casparser",
-  "version": "1.0.0",
-  "title": "مكتبة casparser — مكتبة casparser للغة APL للغة APL",
-  "description": "مكتبة casparser للغة APL. كلمات عربية للغة APL تلف حزمة casparser.",
-  "entry": "casparser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "casparser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "casparser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-casparser"
+ "name": "casparser",
+ "package": "casparser",
+ "version": "1.0.0",
+ "title": "مكتبة casparser للغة APL",
+ "description": "مكتبة casparser للغة APL. كلمات عربية للغة APL تلف حزمة casparser.",
+ "entry": "casparser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "casparser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "casparser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-casparser"
 }
